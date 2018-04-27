@@ -1,5 +1,17 @@
 afin d uploader un package, il faut un compte sur https://pypi.org/
 
+créer un fichier a la racine avec les credentials
+
+`nano ~/.pypirc`
+
+qui contient
+
+```
+[pypi]
+username = <username>
+password = <password>
+```
+
 ```
 python setup.py sdist
 python setup.py bdist_wheel --universal
