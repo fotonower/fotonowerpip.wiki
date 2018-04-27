@@ -1,3 +1,5 @@
+## prérequis
+
 afin d uploader un package, il faut un compte sur https://pypi.org/
 
 créer un fichier a la racine avec les credentials
@@ -11,6 +13,10 @@ qui contient
 username = <username>
 password = <password>
 ```
+
+## upload
+
+à la racine du répo
 
 ```
 python setup.py sdist
