@@ -13,5 +13,7 @@ Here are the main function of FC package
 * veloursFeature : to retrieve Velours Deep Learning Features
 
 
+Example file : https://github.com/fotonower/fotonowerpip/blob/master/doc/example/upload_photo_with_datou.py
+
 
 
