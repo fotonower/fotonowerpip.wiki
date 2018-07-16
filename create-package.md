@@ -23,3 +23,19 @@ python setup.py sdist
 python setup.py bdist_wheel --universal
 twine upload dist/*
 ```
+
+
+## nouvelle version
+
+- changer la version dans setup.py
+
+- supprimer l'ancienne distribution dans dist/
+
+- puis executer 
+
+```
+python setup.py sdist
+python setup.py bdist_wheel --universal
+twine upload dist/*
+```
+
